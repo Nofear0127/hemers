@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>张三 · 个人作品集</title>
+  <meta name="description" content="张三的个人作品集与博客 —— 设计、开发与思考。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="index.html">张三<span class="accent">.</span></a>
+      <nav class="nav__links">
+        <a href="#about">关于</a>
+        <a href="#projects">作品</a>
+        <a href="#skills">技能</a>
+        <a href="blog.html">博客</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换主题">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="avatar">张</div>
+        <h1 class="hero__title">你好,我是<span class="accent">张三</span></h1>
+        <p class="hero__subtitle">一名前端开发者 / 设计爱好者。我喜欢把复杂的想法,做成简单好用的产品。</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">查看作品</a>
+          <a class="btn btn--ghost" href="blog.html">阅读博客</a>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="微博">微博</a>
+          <a href="mailto:hello@example.com">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about">
+        <h2 class="section__title">关于我</h2>
+        <p>我是张三,一名有 X 年经验的前端开发者,专注于 Web 界面与交互体验。平时喜欢折腾开源项目、写点技术笔记,也对设计和摄影感兴趣。这个网站记录我的作品和思考。</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">精选作品</h2>
+        <div class="grid">
+          <article class="card project">
+            <div class="project__thumb">🚀</div>
+            <h3>项目一</h3>
+            <p>一句话描述这个项目做了什么、解决了什么问题。</p>
+            <div class="tags"><span>React</span><span>TypeScript</span></div>
+            <a class="card__link" href="#">查看详情 →</a>
+          </article>
+          <article class="card project">
+            <div class="project__thumb">🎨</div>
+            <h3>项目二</h3>
+            <p>一句话描述这个项目做了什么、解决了什么问题。</p>
+            <div class="tags"><span>设计</span><span>Figma</span></div>
+            <a class="card__link" href="#">查看详情 →</a>
+          </article>
+          <article class="card project">
+            <div class="project__thumb">📦</div>
+            <h3>项目三</h3>
+            <p>一句话描述这个项目做了什么、解决了什么问题。</p>
+            <div class="tags"><span>Node.js</span><span>开源</span></div>
+            <a class="card__link" href="#">查看详情 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section__title">技能</h2>
+        <div class="skills">
+          <span class="pill">HTML / CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">React</span>
+          <span class="pill">Vue</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">UI 设计</span>
+          <span class="pill">Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest posts -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">最新文章</h2>
+        <div class="posts">
+          <a class="post-item" href="post.html">
+            <span class="post-item__date">2026-06-20</span>
+            <span class="post-item__title">我是如何搭建这个个人网站的</span>
+          </a>
+          <a class="post-item" href="post.html">
+            <span class="post-item__date">2026-05-12</span>
+            <span class="post-item__title">前端性能优化的 5 个实用技巧</span>
+          </a>
+          <a class="post-item" href="post.html">
+            <span class="post-item__date">2026-04-03</span>
+            <span class="post-item__title">从设计稿到代码:我的工作流</span>
+          </a>
+        </div>
+        <div style="text-align:center; margin-top:2rem;">
+          <a class="btn btn--ghost" href="blog.html">查看全部文章</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container about">
+        <h2 class="section__title">联系我</h2>
+        <p>有合作、招聘或只是想聊聊?欢迎给我发邮件。</p>
+        <div style="text-align:center; margin-top:1.5rem;">
+          <a class="btn btn--primary" href="mailto:hello@example.com">hello@example.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> 张三 · 用 ❤️ 搭建</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

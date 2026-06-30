@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>博客 · 张三</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="index.html">张三<span class="accent">.</span></a>
+      <nav class="nav__links">
+        <a href="index.html#about">关于</a>
+        <a href="index.html#projects">作品</a>
+        <a href="blog.html">博客</a>
+        <a href="index.html#contact">联系</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换主题">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-head">
+      <div class="container">
+        <h1 class="page-head__title">博客</h1>
+        <p class="page-head__sub">技术笔记、项目复盘与一些随想。</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="blog-list">
+          <article class="blog-card">
+            <a href="post.html"><h2>我是如何搭建这个个人网站的</h2></a>
+            <div class="blog-card__meta"><span>2026-06-20</span> · <span>5 分钟阅读</span></div>
+            <p>从零开始,用纯 HTML/CSS/JS 搭一个不依赖任何框架的个人作品集网站,记录过程与取舍。</p>
+            <div class="tags"><span>前端</span><span>教程</span></div>
+          </article>
+
+          <article class="blog-card">
+            <a href="post.html"><h2>前端性能优化的 5 个实用技巧</h2></a>
+            <div class="blog-card__meta"><span>2026-05-12</span> · <span>8 分钟阅读</span></div>
+            <p>从图片懒加载到代码分割,分享几个在真实项目里立竿见影的性能优化手段。</p>
+            <div class="tags"><span>性能</span><span>前端</span></div>
+          </article>
+
+          <article class="blog-card">
+            <a href="post.html"><h2>从设计稿到代码:我的工作流</h2></a>
+            <div class="blog-card__meta"><span>2026-04-03</span> · <span>6 分钟阅读</span></div>
+            <p>聊聊我从 Figma 设计稿到最终上线代码的完整流程,以及如何减少设计与开发之间的损耗。</p>
+            <div class="tags"><span>设计</span><span>工作流</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> 张三 · 用 ❤️ 搭建</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

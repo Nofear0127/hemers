@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我是如何搭建这个个人网站的 · 张三</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="index.html">张三<span class="accent">.</span></a>
+      <nav class="nav__links">
+        <a href="index.html#about">关于</a>
+        <a href="index.html#projects">作品</a>
+        <a href="blog.html">博客</a>
+        <a href="index.html#contact">联系</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换主题">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="container article">
+      <a class="back-link" href="blog.html">← 返回博客</a>
+      <h1 class="article__title">我是如何搭建这个个人网站的</h1>
+      <div class="article__meta"><span>2026-06-20</span> · <span>5 分钟阅读</span> · <span>前端</span></div>
+
+      <p>这是一篇示例文章。你可以把内容替换成你自己的文字。下面演示了常见的排版元素,方便你写作时参考。</p>
+
+      <h2>为什么从零开始</h2>
+      <p>我想要一个完全属于自己、加载又快的小站,于是决定不用任何框架,只用纯粹的 HTML、CSS 和一点点 JavaScript。这样做的好处是:简单、可控、易于部署。</p>
+
+      <blockquote>简单,是可靠的前提。</blockquote>
+
+      <h2>技术选择</h2>
+      <ul>
+        <li>结构:语义化 HTML</li>
+        <li>样式:原生 CSS + CSS 变量(支持深色模式)</li>
+        <li>交互:少量原生 JavaScript</li>
+      </ul>
+
+      <h2>一段代码</h2>
+      <pre><code>document.getElementById("year")
+  .textContent = new Date().getFullYear();</code></pre>
+
+      <h2>结语</h2>
+      <p>就这样,一个轻量的个人网站就完成了。接下来我会持续在这里记录我的项目和想法,欢迎常来看看。</p>
+
+      <a class="back-link" href="blog.html">← 返回博客</a>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> 张三 · 用 ❤️ 搭建</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
