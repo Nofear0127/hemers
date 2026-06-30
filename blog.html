@@ -63,5 +63,18 @@
   </footer>
 
   <script src="script.js"></script>
+
+  <!-- Dify 对话气泡(右下角) -->
+  <script>
+    window.difyChatbotConfig = {
+      token: 'gcqK8EKu0cl0bgTv',
+      baseUrl: 'https://udify.app'
+    };
+  </script>
+  <script src="https://udify.app/embed.min.js" id="gcqK8EKu0cl0bgTv" defer></script>
+  <style>
+    #dify-chatbot-bubble-button { background-color: var(--accent) !important; }
+    #dify-chatbot-bubble-window { width: 24rem !important; height: 40rem !important; }
+  </style>
 </body>
 </html>
